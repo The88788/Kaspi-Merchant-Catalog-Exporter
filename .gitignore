@@ -1,0 +1,6 @@
+# User exports and local information: don't commit datasets to the public repo.
+*.csv
+*.xlsx
+*.xls
+.DS_Store
+Thumbs.db
