@@ -2,6 +2,15 @@
 
 **Экспорт каталога любого продавца Kaspi.kz в CSV с сортировкой товаров по количеству отзывов.** Бесплатный самостоятельный JavaScript-скрипт, который запускается в консоли браузера. Python, Node.js, расширения, API-ключи и установка программ не требуются.
 
+### English overview
+
+**Kaspi.kz seller catalog scraper and CSV exporter** for product research and marketplace analysis. Run this lightweight JavaScript tool in your browser console to export public seller product listings to an Excel-ready CSV file. Collect product names, prices, ratings, review counts, product IDs, links, image URLs and brands when available. Filter products by title, remove duplicates and sort by the number of product reviews.
+
+**Use cases:** Kaspi merchant catalog export, e-commerce product research, review-count ranking and competitor assortment analysis. No Python installation, browser extension or paid API is required. Product review counts belong to shared listings; they are **not** the seller's actual sales figures.
+
+**Quick start:** open the [JavaScript exporter](kaspi-merchant-export.js), set `SETTINGS.SHOP_URL_OR_ID` to a Kaspi seller URL or numeric merchant ID, open `kaspi.kz` in your browser, then paste the script into DevTools Console. See the Russian step-by-step guide below.
+
+
 > **Независимый неофициальный проект.** Не является продуктом Kaspi.kz и не связан с Kaspi. Использует веб-запросы, которые площадка может изменить или ограничить. Не предназначен для обхода защит и ограничений доступа.
 
 ## Что умеет
